@@ -28,7 +28,7 @@ lint:
 	@if [ -z "$$(find services/api -type f ! -name .gitkeep -print -quit)" ]; then \
 		echo "Skipping API lint: services/api contains only .gitkeep."; \
 	else \
-		ruff check services/api services/engine; \
+		cd services/api && ruff check .; \
 	fi
 	@if [ -z "$$(find apps/web -type f ! -name .gitkeep -print -quit)" ]; then \
 		echo "Skipping web lint: apps/web contains only .gitkeep."; \
@@ -37,7 +37,7 @@ lint:
 	fi
 
 format:
-	ruff format services/api services/engine
+	cd services/api && ruff format .
 	@if [ -n "$$(find apps/web -type f ! -name .gitkeep -print -quit)" ]; then \
 		cd apps/web && npx prettier --write .; \
 	else \
