@@ -1,9 +1,9 @@
-* @Daaksh05 @linghurajpr
+* @Daaksh05
 /apps/web/ @Daaksh05
-/services/api/ @linghurajpr
-/services/engine/ @linghurajpr
-/packages/contracts/ @Daaksh05 @linghurajpr
-/data/seed/ @Daaksh05 @linghurajpr
-/infra/ @Daaksh05 @linghurajpr
-/docs/ @Daaksh05 @linghurajpr
-/.github/ @Daaksh05 @linghurajpr
+/services/api/ @Daaksh05
+/services/engine/ @Daaksh05
+/packages/contracts/ @Daaksh05
+/data/seed/ @Daaksh05
+/infra/ @Daaksh05
+/docs/ @Daaksh05
+/.github/ @Daaksh05
